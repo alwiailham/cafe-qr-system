@@ -1,0 +1,41 @@
+/* Navigation link hover effects */
+.nav-link {
+    @apply px-3 py-2 rounded-lg transition duration-300;
+}
+
+.nav-link-active {
+    @apply bg-indigo-700 text-white;
+}
+
+/* Dropdown styling */
+.dropdown-content {
+    @apply rounded-lg shadow-lg ring-1 ring-black ring-opacity-5;
+}
+
+/* Responsive improvements */
+@media (max-width: 640px) {
+    .nav-link {
+        @apply px-4 py-3;
+    }
+}
+
+/* Smooth transitions */
+.fade-enter-active,
+.fade-leave-active {
+    transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+    opacity: 0;
+}
+
+/* Active navigation link styling */
+.nav-link-active {
+    @apply bg-blue-500 text-white;
+}
+
+/* Untuk versi terang */
+.nav-link-active-light {
+    @apply bg-gray-100 text-gray-900 font-semibold;
+}
